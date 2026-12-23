@@ -1,0 +1,53 @@
+@media (max-width:1100px){.top-btn span{display:none}.top-btn{padding:0}}
+@media (max-aspect-ratio:4/5){
+  .hero{inset:0 0 auto;height:auto}.hero img{height:auto;object-fit:fill}
+  .invite{left:0;right:0;width:auto;top:auto;bottom:calc(5vh + var(--sb));transform:none;padding:0 1.6rem;text-align:center}
+  .invite h1{font-size:clamp(3rem,14.6vw,6rem);margin:0 auto .9rem}.invite .line{margin:0 auto;max-width:21rem}.invite .ar{text-align:center;margin:.3rem 0 1rem}
+  .skybox{--ar:calc(1000/2050)}.route-wide{display:none}.route-tall{display:block}
+  .place-b{left:67%;top:60.2%}.place-a{left:38%;top:86%}
+  .sky-text{left:0;right:0;width:auto;padding:0 1.6rem;top:max(var(--top),8vh);text-align:center}.sky-text .line{margin:0 auto}.sky-text .ar{text-align:center}
+  .night img{object-position:50% 50%}
+}
+@media (max-width:860px),(max-aspect-ratio:1/1){
+  :root{--side:1.3rem}
+  .chess{display:flex;flex-direction:column;justify-content:safe center;padding:var(--top) 0 calc(var(--nav) + 8px + var(--sb))}
+  .chess-text,.piece-word{position:static;width:auto;text-align:center;padding:0 1.5rem}
+  .chess-text h2{margin-bottom:.6rem}.chess-text .ar{text-align:center;font-size:1.45rem}.chess-text .line{max-width:28rem;margin:0 auto}
+  .board{position:relative;flex:none;right:auto;top:auto;transform:none;width:142%;margin:0 0 0 -21%;max-width:none}
+  .board::after{background:linear-gradient(0deg,#050304,rgba(5,3,4,0) 14%),linear-gradient(180deg,#050304,rgba(5,3,4,0) 14%)}
+  .piece-word{min-height:8rem;justify-content:flex-start;max-width:30rem;margin:0 auto}
+  .feelings header{padding:max(.9rem,env(safe-area-inset-top)) 1.3rem .8rem;padding-right:120px;display:block}
+  .feelings h2{font-size:clamp(1.9rem,8vw,2.8rem)}.feelings .ar{text-align:left;font-size:1.35rem;line-height:1.7}
+  .plates{flex-wrap:wrap}.plate{flex:0 0 33.333%;height:50%}.plate.now{flex-grow:0}
+  .plate span{font-size:1.12rem;bottom:.7rem}
+  .feeling-word{min-height:3.7em;margin:.8rem auto calc(var(--nav) + 58px + var(--sb))}
+  .gather{bottom:calc(var(--nav) + 4px + var(--sb))}.envelope{bottom:calc(var(--nav) + 6px + var(--sb))}
+  .sketch-layout{gap:.4rem;padding-left:0;padding-right:0}
+  .book{display:block;aspect-ratio:auto;width:min(91%,34rem);perspective:1600px;filter:none}
+  .page-left{background:none;box-shadow:none;color:var(--ivory);padding:0 .3rem 1.6rem;gap:.4rem;text-align:center;align-items:center}
+  .page-left h2{font-size:clamp(2.1rem,9vw,3rem)}.page-left .line{color:var(--soft);font-size:1.2rem}.page-left .ar{color:#e9d3a3;font-size:1.45rem;text-align:center}
+  .page-right,.leaf{width:100%;height:min(46vh,108vw)}.page-right{border-radius:3px;box-shadow:inset 26px 0 26px -20px rgba(50,30,20,.5),4px 4px 0 -1px #cdbb9b,8px 7px 0 -2px #b7a37f;padding:20px}
+  .leaf-front{padding:20px}.book::after{display:none}.leaf{top:auto;bottom:0}.pressed{top:auto;bottom:min(46vh,108vw)}
+  .turner{gap:1rem}
+  .scrap{padding:var(--top) 1.3rem calc(var(--nav) + 2rem + var(--sb))}.scrap header{text-align:center;margin:0 auto 1.4rem}.scrap header .ar{text-align:center;font-size:1.45rem}
+  .album{position:relative;inset:auto;display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1.1rem;max-width:32rem;margin:0 auto}
+  .polaroid{position:relative;width:auto;left:auto!important;top:auto!important}.polaroid:last-child:nth-child(odd){grid-column:1/-1;width:min(62%,17rem);margin:0 auto}
+  .folded{position:relative;right:auto;top:auto;display:block;margin:1.8rem auto 0}.spark{left:10%;top:auto;bottom:calc(var(--nav) + 3rem)}
+  .night-props{height:25vh}#night-queen{left:-6vw}#night-bouquet{right:-4vw}
+  .ending{top:max(var(--top),9vh);height:48vh}.final-roses{height:58vh}
+  .skip{bottom:calc(var(--nav) + 2px + var(--sb));right:1.3rem}
+}
+@media (max-height:740px) and (max-width:500px){
+  .scene h2{font-size:1.95rem}.scene .ar{font-size:1.3rem;line-height:1.55}.scene .line{font-size:1.12rem;line-height:1.28}
+  .invite h1{font-size:2.75rem}.invite{bottom:3vh}.invite .ar{margin:.1rem 0 .7rem}
+  .board{width:132%;margin-left:-16%}.piece-word{min-height:6.5rem}.said{font-size:1.3rem}
+  .feeling-word{font-size:1.18rem;margin-top:.5rem;min-height:3.5em}
+  .sketch-layout{padding-top:calc(var(--top) - .7rem);gap:.2rem}.page-right,.leaf{height:39vh}.page-right,.leaf-front{padding:12px}.pressed{bottom:39vh}.page-left{padding-bottom:1.3rem;gap:.15rem}
+}
+@media (max-width:380px){#where-title{font-size:1.1rem}.turner .btn-line{font-size:.94rem}}
+@media (max-height:520px) and (min-aspect-ratio:1/1){
+  .invite{width:46vw}.invite h1{font-size:2.7rem;margin-bottom:.6rem}.invite .ar{margin:.1rem 0 .5rem;font-size:1.2rem}.invite .btn{min-height:46px}.scene .line{font-size:1.05rem}
+  .scene h2{font-size:1.9rem}.chess-text{top:3.6rem;width:32vw}.chess-text .line{display:none}.piece-word{bottom:calc(var(--nav) - 10px);width:30vw}.said{font-size:1.15rem}
+  .feelings header{padding-top:.6rem}.feelings .ar{font-size:1.15rem;line-height:1.4}.feeling-word{font-size:1.1rem;min-height:1.3em;margin-top:.4rem}
+  .book{width:min(80vw,40rem);aspect-ratio:auto;min-height:20rem}.page-left{padding:5%;gap:.4rem}.last-1{font-size:1.6rem}.night-props{height:30vh}
+}

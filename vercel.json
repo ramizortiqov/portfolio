@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/garden", "destination": "/garden/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/garden/:path*",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, noimageindex" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    }
+  ]
+}
